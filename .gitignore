@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Chroma vector DB
+.rag_chroma/
+
+# Streamlit cache
+.streamlit/
+.cache/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
